@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <Version>0.3.0</Version>
+    <AssemblyVersion>0.3.0.0</AssemblyVersion>
+    <FileVersion>0.3.0.0</FileVersion>
+    <Authors>Namoshek (Marvin Mall)</Authors>
+    <Company>Namoshek (Marvin Mall)</Company>
+    <PackageId>OpenChargeMeteringFormat</PackageId>
+    <Product>OpenChargeMeteringFormat</Product>
+    <Description>A .NET implementation of the Open Charge Metering Format (OCMF).</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/Namoshek/OpenChargeMeteringFormat</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/Namoshek/OpenChargeMeteringFormat.git</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageTags>ocmf</PackageTags>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FluentResults" Version="3.16.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+
+</Project>
